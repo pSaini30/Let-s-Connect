@@ -1,0 +1,305 @@
+:root {
+  color: #172026;
+  background: #f4f7f6;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  border: 0;
+  border-radius: 6px;
+  background: #23343b;
+  color: #ffffff;
+  cursor: pointer;
+  min-height: 40px;
+  padding: 0 14px;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+input {
+  width: 100%;
+  border: 1px solid #cbd8d4;
+  border-radius: 6px;
+  min-height: 42px;
+  padding: 0 12px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #2f806f;
+  box-shadow: 0 0 0 3px rgba(47, 128, 111, 0.14);
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+h2 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+h3 {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+p,
+span,
+small {
+  color: #61706c;
+}
+
+.auth-shell {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 24px;
+}
+
+.auth-card {
+  display: grid;
+  gap: 22px;
+  width: min(430px, 100%);
+  padding: 28px;
+  border: 1px solid #d7e0dd;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.app-shell {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  min-height: 100vh;
+}
+
+.sidebar {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 24px;
+  padding: 24px;
+  border-right: 1px solid #d7e0dd;
+  background: #ffffff;
+}
+
+.sidebar nav {
+  display: grid;
+  align-content: start;
+  gap: 10px;
+}
+
+.sidebar nav button {
+  justify-content: flex-start;
+  width: 100%;
+  background: #e7eeeb;
+  color: #172026;
+  text-align: left;
+}
+
+.sidebar nav button.active,
+.primary {
+  background: #2f806f;
+  color: #ffffff;
+}
+
+.profile,
+.stack {
+  display: grid;
+  gap: 10px;
+}
+
+.profile strong,
+.profile span,
+.profile small {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.link-button {
+  background: transparent;
+  color: #2f806f;
+  padding: 0;
+  min-height: auto;
+  text-align: left;
+}
+
+.content-page {
+  display: grid;
+  align-content: start;
+  gap: 22px;
+  padding: 28px;
+}
+
+.page-header,
+.conversation-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.page-header.compact {
+  align-items: flex-start;
+}
+
+.search-row,
+.message-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+}
+
+.two-column {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(280px, 1fr));
+  gap: 22px;
+}
+
+.list {
+  display: grid;
+  gap: 10px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid #d7e0dd;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.item div {
+  min-width: 0;
+}
+
+.item strong,
+.item span {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.empty {
+  padding: 18px;
+  border: 1px dashed #cbd8d4;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.chat-layout {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  min-height: 100vh;
+}
+
+.contacts-panel {
+  display: grid;
+  align-content: start;
+  gap: 18px;
+  padding: 24px;
+  border-right: 1px solid #d7e0dd;
+  background: #fbfcfb;
+}
+
+.contact {
+  display: grid;
+  gap: 2px;
+  width: 100%;
+  min-height: 58px;
+  padding: 10px 12px;
+  background: #ffffff;
+  color: #172026;
+  border: 1px solid #d7e0dd;
+  text-align: left;
+}
+
+.contact.active {
+  background: #d5eee6;
+  border-color: #2f806f;
+}
+
+.contact span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.conversation {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 14px;
+  padding: 24px;
+}
+
+.chat-window {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow-y: auto;
+  min-height: 420px;
+  padding: 14px;
+  border: 1px solid #d7e0dd;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.bubble {
+  max-width: min(68%, 520px);
+  align-self: flex-start;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #edf1ef;
+  overflow-wrap: anywhere;
+}
+
+.bubble.mine {
+  align-self: flex-end;
+  background: #d5eee6;
+}
+
+@media (max-width: 900px) {
+  .app-shell,
+  .chat-layout,
+  .two-column {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar,
+  .contacts-panel {
+    border-right: 0;
+    border-bottom: 1px solid #d7e0dd;
+  }
+
+  .sidebar {
+    grid-template-rows: auto auto auto;
+  }
+}

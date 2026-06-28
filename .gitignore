@@ -1,0 +1,9 @@
+# Ignore temporary files and node modules
+*.tmp
+*.temp
+temp/
+node_modules/
+*.log
+*.DS_Store
+*/bin
+*/obj
